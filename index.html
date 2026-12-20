@@ -302,8 +302,13 @@ async function build(){
     const out=document.createElement('canvas');out.width=S;out.height=S;
     const o=out.getContext('2d');
     o.fillStyle=hex||'#fff';o.fillRect(0,0,S,S);
+    // white or black: thin outer ring in the opposite color so the border shows on light and dark feeds
+    if(bw&&(hex==='#ffffff'||hex==='#000000')){
+      const ring=Math.max(2,Math.round(bw*0.22));
+      o.fillStyle=hex==='#ffffff'?'#000000':'#ffffff';o.fillRect(0,0,S,S);
+      o.fillStyle=hex;o.fillRect(ring,ring,S-2*ring,S-2*ring);
+    }
     o.fillStyle='#fff';o.fillRect(bw,bw,inner,inner);
-    if(hex==='#ffffff'){o.strokeStyle='#c9c9c9';o.lineWidth=2;o.strokeRect(1,1,S-2,S-2)}
     const x=Math.round(bw+(inner-W)/2);
     o.drawImage(a.c,a.x,a.y,a.w,a.h,x,Math.round(bw+(inner-a.h)/2),a.w,a.h);
     o.drawImage(b.c,b.x,b.y,b.w,b.h,Math.round(x+a.w+gap),Math.round(bw+(inner-b.h)/2),b.w,b.h);
