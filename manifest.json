@@ -1,6 +1,6 @@
 {
-  "name": "Bethany Bulletin",
-  "short_name": "Bulletin",
+  "name": "Bulletin&Border",
+  "short_name": "Bulletin&Border",
   "description": "Turn the weekly Bethany Lutheran bulletin PDF into a square image, and add borders to photos and videos.",
   "start_url": "./",
   "scope": "./",

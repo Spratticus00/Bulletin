@@ -1,4 +1,4 @@
-# Bulletin
+# Bulletin&Border
 
 Bethany Lutheran Church's media app, with two tabs. Everything runs in the browser; files never leave the device.
 
@@ -15,4 +15,4 @@ Adds the same colored border to every photo and video in a batch, with presets s
 `index.html` is the tab bar; each tool loads in its own frame and keeps its work when you switch tabs.
 
 ## Install on iPhone
-Open https://spratticus00.github.io/Bulletin/ in Safari, tap Share, then **Add to Home Screen**.
+Open https://spratticus00.github.io/Bulletin-Border/ in Safari, tap Share, then **Add to Home Screen**.
