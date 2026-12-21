@@ -25,13 +25,14 @@
 <style>
 :root{--navy:#1e3a5f}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:var(--navy);font:16px/1.4 Inter,system-ui,-apple-system,sans-serif}
-body{display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+html,body{margin:0;height:100%;background:#fff;font:16px/1.4 Inter,system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme:dark){html,body{background:#0f1620}}
+body{position:fixed;inset:0;display:flex;flex-direction:column;overflow:hidden}
 nav{flex:none;display:flex;justify-content:center;gap:6px;padding:calc(8px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) 8px calc(12px + env(safe-area-inset-left));background:var(--navy)}
 nav button{flex:1;max-width:220px;min-height:44px;border:0;border-radius:10px;background:transparent;color:#cfdbe9;font:inherit;font-weight:600;font-size:17px;cursor:pointer}
 nav button[aria-selected=true]{background:#fff;color:var(--navy)}
 nav button:focus-visible{outline:3px solid #9cc0ea;outline-offset:2px}
-.views{flex:1;position:relative;background:#fff;padding-bottom:env(safe-area-inset-bottom)}
+.views{flex:1;position:relative;background:#fff}
 @media (prefers-color-scheme:dark){.views{background:#0f1620}}
 iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 iframe[hidden]{display:none}
