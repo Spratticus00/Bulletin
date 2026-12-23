@@ -191,7 +191,7 @@ function goldRays(ctx,W,H,b,o){
   o=o||0;if(b-o<2)return;
   const cx=W/2,cy=H/2,step=Math.max(6,(b-o)*0.5),lw=Math.max(1,Math.min(W,H)/1080*1.6);
   ctx.save();ctx.beginPath();ctx.rect(o,o,W-2*o,H-2*o);ctx.rect(b,b,W-2*b,H-2*b);ctx.clip('evenodd');
-  ctx.strokeStyle='rgba(212,160,23,0.45)';ctx.lineWidth=lw;ctx.beginPath();
+  ctx.strokeStyle='rgba(176,128,10,0.85)';ctx.lineWidth=lw;ctx.beginPath();
   const side=(x0,y0,x1,y1)=>{const len=Math.hypot(x1-x0,y1-y0),n=Math.max(1,Math.round(len/step));for(let i=0;i<n;i++){const t=i/n;ctx.moveTo(cx,cy);ctx.lineTo(x0+(x1-x0)*t,y0+(y1-y0)*t)}};
   side(o,o,W-o,o);side(W-o,o,W-o,H-o);side(W-o,H-o,o,H-o);side(o,H-o,o,o);
   ctx.stroke();ctx.restore();
